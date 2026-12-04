@@ -1,3 +1,7 @@
+<!-- kg-portfolio-cover-v2 -->
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#ai-coder"><img src="assets/portfolio-cover-v2.svg" width="900" alt="Protótipo de IA — AI learning prototype"></a></p>
+<p align="center"><a href="https://kgasil.github.io/portfolio/cases.html#ai-coder">Estudo de caso / Case study</a> · <a href="https://github.com/Kgasil">Perfil / Profile</a></p>
+
 # K&G Vision — AI Coder
 
 <!-- kg-personal-portfolio-v1 -->
